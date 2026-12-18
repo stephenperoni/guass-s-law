@@ -82,6 +82,7 @@
       '<button class="menu-btn" aria-label="Menu" aria-expanded="false">☰</button>' +
       '<nav class="navlinks">' +
       PAGES.map(p => `<a href="${p.href}" class="${p.id === activeId ? 'active' : ''}">${p.label}</a>`).join('') +
+      '<a href="https://github.com/jcorrea510-ops/guass-s-law" target="_blank" rel="noopener" style="opacity:0.6;font-size:0.85em" title="Original simulation by student developer jcorrea510-ops">Built by jcorrea510-ops</a>' +
       '</nav>';
     const btn = host.querySelector('.menu-btn');
     const links = host.querySelector('.navlinks');
