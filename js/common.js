@@ -1,8 +1,8 @@
 /* Shared helpers for every page (classic script → window.EL) */
 (function () {
   'use strict';
-  const K = 8.9875517923e9;      // Coulomb constant, N·m²/C²
-  const EPS0 = 8.8541878128e-12; // vacuum permittivity, C²/(N·m²)
+  const K = 9.0e9;      // Coulomb constant, N·m²/C²
+  const EPS0 = 8.85e-12; // vacuum permittivity, C²/(N·m²)
 
   const PREFIXES = [
     { e: 12, s: 'T' }, { e: 9, s: 'G' }, { e: 6, s: 'M' }, { e: 3, s: 'k' }, { e: 0, s: '' },
